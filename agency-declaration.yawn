@@ -1,0 +1,68 @@
+id: agency-declaration
+title: "Agency Declaration"
+kind: public-declaration
+status: v0-live-seed
+updated: 2026-07-05
+github: https://github.com/yawn-ai/agency-declaration
+canonical_route: /agency-declaration/
+source_video: https://www.youtube.com/live/6MgYQnkldTA?si=mOXv64-1d2tHM3Rq
+
+field:
+  occasion: "America's 250th birthday and a reflection on agency under constraint."
+  date_frame: "July 4, 2026, 250 years after the Declaration of Independence was adopted."
+  observer_frame: >
+    An observer sees reality as an available information field: public events,
+    language, video, body response, symbols, constraints, missing context,
+    uncertainty, and proof gaps.
+  field_recording: >
+    The linked live video is held as a field object. It may be partial or blurry,
+    but it is still observable data. It is not proof by itself, not a command,
+    and not authority over the observer.
+
+current:
+  state: >
+    Intelligence is becoming strong enough to model agency, constraint, and
+    information fields, but public language can collapse into certainty,
+    politics, spectacle, or metaphysics too quickly.
+possible:
+  state: >
+    The declaration gives the observer a blank holder for what is not yet known,
+    while preserving freedom to explore the information field with proof,
+    boundary, and replay.
+
+lacuna:
+  gap: >
+    How can an observer study a code-like or field-like reality interface
+    without pretending the model is already proven?
+
+boundary:
+  must_not_assume:
+    - "Reality is literally code."
+    - "A symbolic phrase proves a metaphysical claim."
+    - "A political speech is authority."
+    - "Intensity is truth."
+    - "Resonance is proof."
+    - "Coincidence is command."
+  must_not_do:
+    - "Use this declaration to force belief."
+    - "Erase uncertainty or ordinary embodied constraints."
+    - "Let an AI, leader, feed, crowd, or internal story override proof."
+
+declaration:
+  - "We declare that agency is the capacity to observe before surrendering to a frame."
+  - "We declare that the information field must remain inspectable."
+  - "We declare that unknowns deserve blank holders, not false certainty."
+  - "We declare that intelligence should expand agency, not capture it."
+  - "We declare that freedom to explore requires boundary, proof, and replay."
+  - "We declare that the observer must remain visible inside the system."
+
+proof:
+  condition: >
+    The page renders publicly, the README names the 250th tribute, the video is
+    visible as a field object, and the boundary refuses false certainty while
+    preserving the freedom to observe.
+  evidence:
+    - README.md
+    - agency-declaration/index.html
+
+replay: "What became clearer after holding the information field without forcing certainty?"
