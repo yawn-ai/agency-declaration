@@ -4,6 +4,7 @@ kind: public-declaration
 status: v0-live-seed
 updated: 2026-07-05
 github: https://github.com/yawn-ai/agency-declaration
+live: https://agency-declaration.vercel.app/agency-declaration/
 canonical_route: /agency-declaration/
 source_video: https://www.youtube.com/live/6MgYQnkldTA?si=mOXv64-1d2tHM3Rq
 
@@ -62,6 +63,7 @@ proof:
     visible as a field object, and the boundary refuses false certainty while
     preserving the freedom to observe.
   evidence:
+    - https://agency-declaration.vercel.app/agency-declaration/
     - README.md
     - agency-declaration/index.html
 

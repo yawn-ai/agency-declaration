@@ -14,7 +14,7 @@ into command or intensity into truth.
 
 ## Live
 
-- Production: pending first Vercel deployment
+- Production: [agency-declaration.vercel.app/agency-declaration/](https://agency-declaration.vercel.app/agency-declaration/)
 - Canonical route: `/agency-declaration/`
 - Source object: [agency-declaration.yawn](agency-declaration.yawn)
 - Parent repo: [github.com/yawn-ai/.yawn](https://github.com/yawn-ai/.yawn)
